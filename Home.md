@@ -27,7 +27,7 @@ srtpdecrypt can be compiled for Windows and Linux.
 ### For Linux:
 * Download and install the libpcap-dev (for example 'sudo apt-get install libpcap0.8-dev')
 * Copy all .h and .c files to a folder
-* gcc a.c b.c -lpcap
+* gcc aes.c analyze.c base64.c decrypt.c extract.c file.c hex.c srtpdecrypt.c usage-and-help.c -o srtpdecrypt -lpcap
 
 
 
