@@ -63,7 +63,7 @@ If the codec is SILK/8000 or SILK/16000, srtpdecrypt creates a SILK SDK binary f
 `decoder.exe output-SILK16000.bit help.pcm -Fs_API 16000`  
 `ffmpeg.exe -f s16le -ar 16000 -i help.pcm out.wav`
 
-(Note: executables of the decoder tool for Windows and for Linux are included for convenience. You better grab the SILK SDK from https://github.com/gaozehua/SILKCodec and compile the decoder tool yourself.)
+(Note: executables of the SILK SDK decoder tool for Windows and for Linux are included for convenience. You can also grab the SILK SDK from https://github.com/gaozehua/SILKCodec and compile the decoder tool yourself.)
 
 Codecs other than G.711, G.722 and SILK/8000 or SILK/16000 are not supported.
 
